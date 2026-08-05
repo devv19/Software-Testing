@@ -1,0 +1,7 @@
+===== BILL REPORT =====
+Total Price : $39.98
+Discount    : $0
+GST         : $3.2
+Shipping    : $0
+Final Amount: $43.18
+Test Status : PASS
